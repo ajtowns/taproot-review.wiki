@@ -107,5 +107,5 @@ Options were:
 
 * ACK -- go ahead and move to the next stage
 * CHECK -- go ahead, but take a serious look at the issues mentioned below first
-* BLOCK -- do not go ahead until theissues mentioned below are fixed
+* BLOCK -- do not go ahead until the issues mentioned below are fixed
 * NACK -- there are major problems withthis approach, and a serious rethink isrequired
