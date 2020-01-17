@@ -108,4 +108,4 @@ Options were:
 * ACK -- go ahead and move to the next stage
 * CHECK -- go ahead, but take a serious look at the issues mentioned below first
 * BLOCK -- do not go ahead until the issues mentioned below are fixed
-* NACK -- there are major problems with this approach, and a serious rethink isrequired
+* NACK -- there are major problems with this approach, and a serious rethink is required
