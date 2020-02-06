@@ -67,6 +67,12 @@ Results from the taproot review [https://forms.gle/8ZB19FAj7mfZJV6t8 conclusions
 | 3/5
 |
 |-
+| Max Hillebrand
+| towardsliberty.com, wasabiwallet.io
+| ACK
+| 4/5
+| [https://github.com/sipa/bips/pull/126 #126], [https://github.com/sipa/bips/pull/146 #146]
+|-
 |}
 
 Summary of anonymous responses:
@@ -92,7 +98,7 @@ Summary of anonymous responses:
 | 3/5
 |
 |-
-| 1
+| 2
 | ACK
 | 4/5
 |
